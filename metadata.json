@@ -1,0 +1,6 @@
+{
+  "name": "Rauchtown Scout",
+  "description": "Central PA outdoor scouting map with dated satellite imagery, Terrarium DEM contours/slope/aspect, PA parcels and public lands, live wind scent cones, waypoints with offline photos, GPS trail recording, and on-device Scouting AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

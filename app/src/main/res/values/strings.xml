@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Rauchtown Scout</string>
+    <string name="loading_map">Loading Central PA topo &amp; scouting layers…</string>
+    <string name="offline_notice">Offline mode — using cached tiles &amp; local data</string>
+    <string name="location_dialog_title">Location Access</string>
+    <string name="location_dialog_body">Rauchtown Scout uses GPS to center on your position, drop GPS pins, and record deer trails &amp; habitat edges.</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_retry">Retry</string>
+    <string name="export_saved">File saved successfully</string>
+    <string name="export_cancelled">Export cancelled</string>
+    <string name="export_failed">Could not save file</string>
+    <string name="error_load_title">Map failed to load</string>
+    <string name="error_load_body">Check your connection to load initial map assets, or retry using cached data.</string>
+</resources>
